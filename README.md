@@ -1,6 +1,3 @@
-<details>
-       <summary>Welcoming ASCII art (click to expand)</summary>
-
 ```
                             .                            
                    '                                     
@@ -35,7 +32,6 @@
                  '?$$S._,   __  ,.                       
 
 ```
-</details>
 
 # Hello!
 My name is `nmpz_t`. The name "nmpz_t" comes from my initials "NMP" combined with GMP's arbitrary precision integer type, `mpz_t`. I'm a self-taught programmer. As the welcoming ASCII art states, I mainly code in C, though I also write C++, and know a bit of Python (it was my first language some 5 years ago).
